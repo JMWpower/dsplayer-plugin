@@ -14,7 +14,9 @@ https://raw.githubusercontent.com/JMWpower/dsplayer-plugin/main/market.json
 |---|---|---|---|---|
 | 多聚听书 | `duoju-ting` | 1.9.3 | import | `duoju-ting.zip` |
 | 多聚网盘（安卓） | `duojupan` | 1.6.1 | import | `duojupan-1.6.1.zip` |
-| TG短剧库 | `tgdrama` | 1.45.2 | import | `tgdrama-1.45.2.zip` |
+| 文明中国 | `chinaciv` | 1.1.0 | import | `chinaciv-1.1.0.zip` |
+| 老黄历 | `huangli` | 1.3.7 | import | `huangli-1.3.7.zip` |
+| TG短剧库 | `tgdrama` | 1.48.2 | import | `tgdrama-1.48.2.zip` |
 
 ### 应用（app）
 
@@ -35,4 +37,4 @@ https://raw.githubusercontent.com/JMWpower/dsplayer-plugin/main/market.json
 
 以下包仍保留在 `packages/`，登记在 `market.json` 顶层 `hidden` 数组里（闸门跳过孤儿判定），市场列表不显示。要重新上架：把它们移出 `hidden` 并补回对应条目与 README 行。
 
-`duoju-lite-green.zip` · `duojupan-win-1.6.1.zip` · `lanmei-lite-1.0.18.zip` · `djduanju.zip` · `drpy-node-2.0.7.zip` · `legado-tvbox-source-1.0.1.zip` · `legado-server-node-1.5.0.zip` · `legado-shelf-library-1.1.0.zip` · `legado-shelf-library-1.1.1.zip`
+`duoju-lite-green.zip` · `duojupan-win-1.6.1.zip` · `lanmei-lite-1.0.18.zip` · `djduanju.zip` · `drpy-node-2.0.7.zip` · `legado-tvbox-source-1.0.1.zip` · `legado-server-node-1.5.0.zip`

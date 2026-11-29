@@ -2,7 +2,7 @@
   "logo": "icons/market.png",
   "name": "DsPlayer JmwPower插件市场",
   "desc": "JmwPower维护的插件分发索引",
-  "updatedAt": "2026-11-22T20:36:02+08:00",
+  "updatedAt": "2026-11-29T18:04:09+08:00",
   "hidden": [
     "djduanju.zip",
     "drpy-node-2.0.7.zip",
@@ -10,13 +10,7 @@
     "duojupan-win-1.6.1.zip",
     "lanmei-lite-1.0.18.zip",
     "legado-tvbox-source-1.0.1.zip",
-    "legado-shelf-library-1.1.0.zip",
-    "legado-server-node-1.5.0.zip",
-    "legado-shelf-library-1.1.1.zip",
-    "legado-shelf-library-1.1.2.zip",
-    "legado-shelf-library-1.2.0.zip",
-    "legado-shelf-library-1.2.1.zip",
-    "legado-shelf-library-1.2.2.zip"
+    "legado-server-node-1.5.0.zip"
   ],
   "plugins": [
     {
@@ -176,17 +170,59 @@
       "name": "TG短剧库",
       "author": "JmwPower",
       "desc": "Telegram 短剧媒体库：自动采集、多清晰度、CDN 分发播放、边播边落盘、限流倒计时恢复。安卓端后台服务。",
-      "version": "1.45.2",
+      "version": "1.48.2",
       "type": "import",
-      "size": 9945284,
-      "url": "packages/tgdrama-1.45.2.zip",
+      "size": 9779816,
+      "url": "packages/tgdrama-1.48.2.zip",
       "icon": "icons/duoju.png",
       "tags": [
         "网络",
         "服务"
       ],
-      "changelog": "v1.45.2：播放器控件无操作自动隐藏由 3 秒缩到 1.2 秒，播放画面更干净。v1.45.1：修复关闭播放器后详情页「继续播放」不跟随实际播放集数，看完最新一集且有更新时自动指向下一集。v1.45.0：设置页新增「运行日志」「服务诊断」面板（复制/清空/关闭，最新在最上）。v1.44.0：剧集数冗余列排序、标签精简、取块闸门分级、只读连接池、孤封面清理。v1.43.0：修复长时间运行后点播一直缓冲（信号量泄漏），三路并发预读提速，限流快速失败 503。",
-      "md5": "772452b34e42370ac5446d99b6b822e7",
+      "changelog": "v1.48.2：排行榜新增搜索与推荐；剧名清洗增强（广告词过滤、成人片识别、可信度评估、繁简互转）；播放预取与流缓存并行下载优化；TG 客户端限流守护与预热；存储搜索/复核/去重与维护。",
+      "md5": "52cc5f0cd7042f31705d00ccfe1fe1ae",
+      "category": "env",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "id": "chinaciv",
+      "name": "文明中国",
+      "author": "chinaciv",
+      "desc": "文明中国：Canvas 六边形互动地图，344 面城市旗帜，地形、铁路、港口、机场、资源与奇观都画在上面；点城市看人口、GDP、三产，顶栏搜城市与省份，手机端可捏合缩放/拖动/双击放大。安卓端后台服务。",
+      "version": "1.1.0",
+      "type": "import",
+      "size": 3647701,
+      "url": "packages/chinaciv-1.1.0.zip",
+      "icon": "icons/chinaciv.png",
+      "tags": [
+        "地图",
+        "工具"
+      ],
+      "changelog": "v1.1.0：只保留互动地图，去掉 1.0.0 的图库；二进制改放 bin/（官方规范布局，修复安装时「未找到可用二进制文件」）。",
+      "md5": "dc82e4970339a27e3d0aaa396ba7442d",
+      "category": "env",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "id": "huangli",
+      "name": "老黄历",
+      "author": "huangli",
+      "desc": "老黄历·汉字时钟：汉字时钟首页、今日宜忌/值神/冲煞/四柱八字、二十四节气与七十二候、月历与择吉，全部本地推算、无外部请求。安卓端后台服务。",
+      "version": "1.3.7",
+      "type": "import",
+      "size": 2595554,
+      "url": "packages/huangli-1.3.7.zip",
+      "icon": "icons/huangli.png",
+      "tags": [
+        "黄历",
+        "工具"
+      ],
+      "changelog": "v1.3.7：宜忌等第按《协纪辨方书》卷九至卷十一移植物化（等第 0–5、四策略、遇德），吉神 23 / 凶煞 40 扩充，月历按等第标大吉/吉，诸事皆忌日只滤大事，择吉与当日页口径统一。",
+      "md5": "e022ec377fb12c2c94c243b52a85928c",
       "category": "env",
       "platforms": [
         "android"
