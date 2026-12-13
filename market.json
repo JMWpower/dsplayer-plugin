@@ -170,7 +170,7 @@
       "name": "红果短剧",
       "author": "JmwPower",
       "desc": "红果短剧单源后端，免登录。默认端口 2599",
-      "version": "1.5.9",
+      "version": "1.6.1",
       "type": "import",
       "size": 6383611,
       "url": "packages/hgdj.zip",
@@ -179,8 +179,8 @@
         "网络",
         "服务"
       ],
-      "changelog": "优化播放速率",
-      "md5": "d0e022aeb774d7435da4e3643727705d",
+      "changelog": "优化播放速率，添加系列剧列表",
+      "md5": "28ce7e0eedc8dda72ee74d2ae048b5fe",
       "category": "env",
       "platforms": [
         "android"
