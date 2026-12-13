@@ -166,6 +166,27 @@
       ]
     },
     {
+      "id": "HGDG",
+      "name": "红果短剧",
+      "author": "JmwPower",
+      "desc": "红果短剧单源后端，免登录。默认端口 2599",
+      "version": "1.5.9",
+      "type": "import",
+      "size": 6383611,
+      "url": "packages/红果短剧-插件.zip",
+      "icon": "icons/duoju.png",
+      "tags": [
+        "网络",
+        "服务"
+      ],
+      "changelog": "优化播放速率",
+      "md5": "d0e022aeb774d7435da4e3643727705d",
+      "category": "env",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
       "id": "tgdrama",
       "name": "TG短剧库",
       "author": "JmwPower",
