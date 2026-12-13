@@ -166,14 +166,14 @@
       ]
     },
     {
-      "id": "HGDG",
+      "id": "hgdj",
       "name": "红果短剧",
       "author": "JmwPower",
       "desc": "红果短剧单源后端，免登录。默认端口 2599",
       "version": "1.5.9",
       "type": "import",
       "size": 6383611,
-      "url": "packages/红果短剧-插件.zip",
+      "url": "packages/hgdj.zip",
       "icon": "icons/duoju.png",
       "tags": [
         "网络",
